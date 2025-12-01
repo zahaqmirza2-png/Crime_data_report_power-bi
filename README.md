@@ -51,7 +51,7 @@ The project uses crime records dataset containing:
   👤 Author
 
 fathima c
-Data Analyst | Python | SQL | Visualization
+Data Analyst | Python | SQL | Visualization | PowerBI
 📧 Email: zahaqmirza2@gmail.com
 
   
