@@ -1,7 +1,7 @@
 # Crime_data_report_power-bi
 📊 Crime Data Analysis Project
 
-A data analysis project focused on understanding crime patterns, detecting trends, and generating insights using Python and data analytics techniques.
+A data analysis project focused on understanding crime patterns, detecting trends, and generating insights using Powerbi and data analytics techniques.
 
 ⸻
 
